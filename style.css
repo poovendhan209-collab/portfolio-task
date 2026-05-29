@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+header {
+    background-color: #0077ff;
+    color: white;
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
